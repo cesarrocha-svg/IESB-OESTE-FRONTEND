@@ -1,0 +1,144 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* GUIA DE CORES */
+:root{
+    --primary:#0f172a;
+    --secondary:#2563eb;
+    --neutral:#f5f5f5;
+}
+
+/* FONTES */
+body{
+    font-family: 'Roboto', sans-serif;
+    background: var(--neutral);
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px;
+    background:var(--primary);
+    color:white;
+}
+
+.logo{
+    font-family:'Poppins', sans-serif;
+    font-size:24px;
+    font-weight:600;
+}
+
+.cart{
+    position:relative;
+    font-size:22px;
+}
+
+.cart-count{
+    position:absolute;
+    top:-10px;
+    right:-10px;
+    background:red;
+    color:white;
+    border-radius:50%;
+    padding:3px 7px;
+    font-size:12px;
+}
+
+/* HERO */
+.hero{
+    height:300px;
+    background:var(--secondary);
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    font-family:'Poppins', sans-serif;
+}
+
+/* GRID PRODUTOS */
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+
+    padding:40px;
+}
+
+/* CARD */
+.product-card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.product-card img{
+    width:100%;
+    margin-bottom:10px;
+}
+
+.product-card h2{
+    font-family:'Poppins', sans-serif;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.price{
+    margin-bottom:10px;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:gray;
+    margin-right:10px;
+}
+
+.new-price{
+    color:var(--secondary);
+    font-weight:bold;
+}
+
+.product-card button{
+    margin-top:auto;
+    padding:10px;
+    border:none;
+    background:var(--secondary);
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.product-card button:hover{
+    background:#1d4ed8;
+}
+
+/* FOOTER */
+.footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.social a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
